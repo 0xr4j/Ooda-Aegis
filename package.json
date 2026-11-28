@@ -24,7 +24,7 @@
     "tailwindcss": "^4.3.3",
     "typescript": "^7.0.2"
   },
-  "description": "OODA-Aegis: a self-healing cyber defense agent built on Meta open-weight models. By Nikhil Kumar.",
-  "author": "Nikhil Kumar",
+  "description": "OODA-Aegis: a self-healing cyber defense agent built on Meta open-weight models. By Nikhil Kumar, Raj Jha and Suryansh.",
+  "author": "Nikhil Kumar, Raj Jha and Suryansh",
   "license": "MIT"
 }

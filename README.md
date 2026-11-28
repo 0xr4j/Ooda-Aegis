@@ -20,7 +20,7 @@ An autonomous defense agent that monitors live web services, instantly mitigates
 
 ## Built During the Hackathon
 
-OODA-Aegis was created by **Nikhil Kumar** for the **Meta Global AI Developer Hackathon 2026** (26 October – 4 November), **Indie track**, under the theme **Build for Your World**. 
+OODA-Aegis was created by **Nikhil Kumar** ([@Nikhil8557](https://github.com/Nikhil8557)), **Raj Jha** ([@0xr4j](https://github.com/0xr4j)) and **Suryansh** for the **Meta Global AI Developer Hackathon 2026** (26 October – 4 November), **Indie track**, under the theme **Build for Your World**. 
 
 While the project started as an early dashboard prototype, the complete end-to-end autonomous agent, vulnerable test harness, verification sandbox, zero-downtime canary rollout engine, Glimmer evaluation harness, and visualizer were built during the final days of the hackathon. Review the complete timeline in the [commit history](https://github.com/Nikhil8557/ooda-aegis/commits/main).
 
@@ -323,7 +323,7 @@ To reset the environment back to the unpatched release, click **Reset** in the d
 
 ## Credits
 
-Engineered by **Nikhil Kumar**.
+Engineered by **Nikhil Kumar** ([@Nikhil8557](https://github.com/Nikhil8557)), **Raj Jha** ([@0xr4j](https://github.com/0xr4j)) and **Suryansh**.
 
 * **Model Providers:** Meta Llama 3.2, Llama 3.1, and Muse Glimmer (utilized under Meta's Community License).
 * **Core Stack:** FastAPI, Nginx, Redis, Docker, Ollama, llama.cpp, React, Vite, TailwindCSS.
